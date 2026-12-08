@@ -4,3 +4,32 @@
       font-size: x-large;
       background-color: lightgreen;
     }
+
+body {
+  background-color: #2b2f36;
+  color: #f0f0f0;
+  font-family: Arial, sans-serif;
+  margin: 30px;
+}
+
+a {
+  color: #7fd1ae;
+}
+
+h1, h2 {
+  color: #7fd1ae;
+}
+
+.highlight {
+  font-weight: bold;
+  color: #7fd1ae;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #888;
+  padding: 6px 10px;
+}
